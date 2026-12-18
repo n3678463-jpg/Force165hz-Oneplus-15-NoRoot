@@ -18,7 +18,7 @@ Rootless per-app refresh-rate unlock for OnePlus phones: **60 / 90 / 120 / 144 /
 
 ## Features
 
-- Pin a refresh rate per app, or arm everything at once
+- Pin a refresh rate per app, or arm everything at once nirob
 - Search, and filters for armed, games, user and system apps
 - Home-screen widget: arm all, clear and pick the rate
 - Watchdog that keeps the rate held, and restores armed apps after a reboot
